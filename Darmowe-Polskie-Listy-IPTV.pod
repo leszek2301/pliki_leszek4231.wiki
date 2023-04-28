@@ -1,4 +1,4 @@
-{{{<span style="color: rgb(255, 0, 0);"><span style="font-size: small;"><span style="font-family: Verdana;">Informacja: </span></span></span><strong><u><span style="color: rgb(255, 0, 0);"><span style="font-size: small;"><span style="font-family: Verdana;">Wszystkie listy dost&#281;pne do pobrania zosta&#322;y znalezione w internecie</span></span></span></u></strong><span style="color: rgb(255, 255, 0);"><span style="font-size: large;"><span style="font-family: Verdana;"><br />
+<span style="color: rgb(255, 0, 0);"><span style="font-size: small;"><span style="font-family: Verdana;">Informacja: </span></span></span><strong><u><span style="color: rgb(255, 0, 0);"><span style="font-size: small;"><span style="font-family: Verdana;">Wszystkie listy dost&#281;pne do pobrania zosta&#322;y znalezione w internecie</span></span></span></u></strong><span style="color: rgb(255, 255, 0);"><span style="font-size: large;"><span style="font-family: Verdana;"><br />
 </span></span></span><span style="color: rgb(255, 0, 0);"><span style="font-size: small;"><span style="font-family: Verdana;">Informacja 2:</span></span></span><span style="color: rgb(255, 255, 0);"><span style="font-size: large;"><span style="font-family: Verdana;"> </span></span></span><span style="color: rgb(255, 0, 0);"><span style="font-size: small;"><span style="font-family: Verdana;">ostatnia aktualizacja strony: 26.04.2023, najnowsze listy: 22, 23, 24, 25</span></span></span><br />
 <span style="color: rgb(255, 255, 0);"><span style="font-size: large;"><span style="font-family: Verdana;"> Wszytskie listy Kwiecie&#324; 2023 (Plik zapakowany, zip):<br />
 <br />
@@ -170,4 +170,4 @@ Pojedyncze listy dost&#281;pne do pobrania (pliki m3u) :</span></span></span><sp
 <br />
 &nbsp; <a href="https://uploadfile.pl/pokaz/2242273---spcm.html" target="_blank">Link do pliku (UploadFile.PL)</a></span></span></span>                
             </section>
-            <section class="widgets">}}}
+            <section class="widgets">
